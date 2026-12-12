@@ -11,7 +11,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export default async function ImpactPage() {
   const indicators = await prisma.impactIndicator.findMany({

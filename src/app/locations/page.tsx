@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import PublicLayout from "@/components/PublicLayout";
 import { MapPin, Phone, Mail, User, ArrowRight, Sparkles } from "lucide-react";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export default async function LocationsIndexPage() {
   const locations = await prisma.location.findMany({

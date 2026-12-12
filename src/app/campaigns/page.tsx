@@ -6,7 +6,7 @@ import PublicLayout from "@/components/PublicLayout";
 import { formatCurrency } from "@/lib/utils";
 import { Heart, ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 export default async function CampaignsIndexPage() {
   const rawCampaigns = await prisma.campaign.findMany({
