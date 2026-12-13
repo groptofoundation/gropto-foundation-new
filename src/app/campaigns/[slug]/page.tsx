@@ -1,3 +1,4 @@
+import { campaignImage } from "@/lib/campaign-image";
 import { verifiedDonationFilter } from "@/lib/verified-donations";
 import { ContentText } from "@/components/WebsiteContent";
 import { notFound } from "next/navigation";
@@ -64,7 +65,7 @@ export default async function CampaignDetailPage({
               <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm">
                 <div className="relative h-72 sm:h-96 overflow-hidden">
                   <img
-                    src={campaign.image}
+                    src={campaignImage(campaign)}
                     alt={campaign.title}
                     className="w-full h-full object-cover"
                   />

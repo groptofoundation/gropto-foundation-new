@@ -106,7 +106,7 @@ export const DEFAULT_WORK_MEDIA: WorkMediaItem[] = [
   {
     id: "media-1",
     type: "image",
-    url: "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=600&q=80",
+    url: "/programmes/mission-poshan.webp",
     title: "Nutrition Drive",
     caption: "1,500 hot nutritious khichdi bowls served in Rohini cluster today. Warm smiles all around!",
     placements: ["homepage"],
@@ -115,7 +115,7 @@ export const DEFAULT_WORK_MEDIA: WorkMediaItem[] = [
   {
     id: "media-2",
     type: "image",
-    url: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80",
+    url: "/programmes/shiksha-setu.webp",
     title: "Shiksha Setu",
     caption: "Interactive science experiments at our Shiksha Setu center. Future innovators in the making.",
     placements: ["homepage"],
@@ -124,7 +124,7 @@ export const DEFAULT_WORK_MEDIA: WorkMediaItem[] = [
   {
     id: "media-3",
     type: "image",
-    url: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80",
+    url: "/programmes/swasthya-raksha.webp",
     title: "Preventive Health Camp",
     caption: "Free preventive eye and dental checkup camp organized in partnership with local medical interns.",
     placements: ["homepage"],
@@ -133,7 +133,7 @@ export const DEFAULT_WORK_MEDIA: WorkMediaItem[] = [
   {
     id: "media-4",
     type: "image",
-    url: "/campaigns/winter-relief.jpg",
+    url: "/campaigns/winter-relief.webp",
     title: "Winter Relief Drive",
     caption: "Thermal blankets for winter relief. Illustrative photo.",
     placements: ["homepage"],

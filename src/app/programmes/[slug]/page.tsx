@@ -2,6 +2,7 @@ import { ContentText } from "@/components/WebsiteContent";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
+import { programmeImage } from "@/lib/programme-image";
 import PublicLayout from "@/components/PublicLayout";
 import {
   Heart,
@@ -57,7 +58,7 @@ export default async function ProgrammeDetailPage({
               <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm">
                 <div className="relative h-72 sm:h-96 overflow-hidden">
                   <img
-                    src={programme.image}
+                    src={programmeImage(programme)}
                     alt={programme.title}
                     className="w-full h-full object-cover"
                   />

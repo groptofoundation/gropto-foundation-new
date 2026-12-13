@@ -1,6 +1,7 @@
 import { ContentText } from "@/components/WebsiteContent";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
+import { programmeImage } from "@/lib/programme-image";
 import PublicLayout from "@/components/PublicLayout";
 import SocialWorkGallery from "@/components/SocialWorkGallery";
 import { getSiteConfig } from "@/lib/site-config";
@@ -64,7 +65,7 @@ export default async function ProgrammesIndexPage() {
                   <div>
                     <div className="relative h-56 overflow-hidden">
                       <img
-                        src={prog.image}
+                        src={programmeImage(prog)}
                         alt={prog.title}
                         className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                       />

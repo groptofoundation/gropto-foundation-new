@@ -1,3 +1,4 @@
+import { campaignImage } from "@/lib/campaign-image";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, Heart, LockKeyhole } from "lucide-react";
 import { ContentImage, ContentText } from "@/components/WebsiteContent";
@@ -44,7 +45,7 @@ export default async function DonatePage({ searchParams }: { searchParams: { cam
                 </p>
               </header>
               {campaign ? (
-                <img src={campaign.image} alt={campaign.title} className="aspect-[16/9] w-full flex-1 object-cover sm:max-h-80" />
+                <img src={campaignImage(campaign)} alt={campaign.title} className="aspect-[16/9] w-full flex-1 object-cover sm:max-h-80" />
               ) : (
                 <ContentImage field="donate.hero-image" src="/donate/community.jpg" alt="Children smiling together" className="aspect-[16/9] w-full flex-1 object-cover object-center sm:max-h-80" />
               )}

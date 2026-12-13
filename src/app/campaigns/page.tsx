@@ -1,3 +1,4 @@
+import { campaignImage } from "@/lib/campaign-image";
 import { verifiedDonationFilter } from "@/lib/verified-donations";
 import { ContentText } from "@/components/WebsiteContent";
 import Link from "next/link";
@@ -55,7 +56,7 @@ export default async function CampaignsIndexPage() {
                 <div>
                   <div className="relative h-56 overflow-hidden">
                     <img
-                      src={camp.image}
+                      src={campaignImage(camp)}
                       alt={camp.title}
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     />

@@ -1,3 +1,4 @@
+import { campaignImage } from "@/lib/campaign-image";
 import { verifiedDonationFilter } from "@/lib/verified-donations";
 import { ContentImage, ContentText } from "@/components/WebsiteContent";
 import Link from "next/link";
@@ -169,8 +170,8 @@ export default async function HomePage() {
                 <div className="relative rounded-[32px] overflow-hidden shadow-[0_24px_50px_rgba(13,27,42,0.16)] border-4 border-white aspect-[4/3] sm:aspect-square">
                   <ContentImage
                     field="home.hero-image"
-                    src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=80"
-                    alt="Gropto Foundation Nutrition Drive"
+                    src="/home-hero.webp"
+                    alt="A child holding a plate of food"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
@@ -228,11 +229,11 @@ export default async function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Visual with Main Photo + Overlapping Inset */}
             <div className="lg:col-span-6 relative">
-              <div className="relative rounded-[28px] overflow-hidden shadow-xl aspect-[4/3] border-4 border-[#F5EFE6]">
+              <div className="relative rounded-[28px] overflow-hidden shadow-xl aspect-[3/2] border-4 border-[#F5EFE6]">
                 <ContentImage
                   field="home.about-image"
-                  src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=80"
-                  alt="Gropto Foundation community action"
+                  src="/about-the-foundation.webp"
+                  alt="Children and volunteers working together in an outdoor classroom"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md px-4 py-2 rounded-xl text-xs font-bold text-[#0D1B2A] shadow-md">
@@ -395,7 +396,7 @@ export default async function HomePage() {
                 <div>
                   <div className="relative h-56 overflow-hidden">
                     <img
-                      src={camp.image}
+                      src={campaignImage(camp)}
                       alt={camp.title}
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     />
