@@ -54,11 +54,11 @@ export default async function AboutPage() {
               </p>
             </div>
 
-            <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[4/3] shadow-md">
+            <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] shadow-md">
               <ContentImage
                 field="about.feature-image"
-                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=80"
-                alt="Gropto Foundation community action"
+                src="/about-the-foundation.webp"
+                alt="Children and volunteers working together in an outdoor classroom"
                 className="w-full h-full object-cover"
               />
             </div>

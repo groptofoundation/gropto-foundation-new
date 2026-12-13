@@ -56,13 +56,13 @@ export default async function ProgrammeDetailPage({
             {/* Main Content */}
             <div className="lg:col-span-8 space-y-8">
               <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm">
-                <div className="relative h-72 sm:h-96 overflow-hidden">
+                <div className="relative aspect-[3/2] overflow-hidden">
                   <img
                     src={programmeImage(programme)}
                     alt={programme.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-left-top"
                   />
-                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-brand-600 shadow-md">
+                  <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-brand-600 shadow-md">
                     {programme.category}
                   </div>
                 </div>

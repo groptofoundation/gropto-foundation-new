@@ -167,7 +167,7 @@ export default async function HomePage() {
             <div className="lg:col-span-5 relative">
               <div className="relative mx-auto max-w-[480px]">
                 {/* Main Hero Photo */}
-                <div className="relative rounded-[32px] overflow-hidden shadow-[0_24px_50px_rgba(13,27,42,0.16)] border-4 border-white aspect-[4/3] sm:aspect-square">
+                <div className="relative rounded-[32px] overflow-hidden shadow-[0_24px_50px_rgba(13,27,42,0.16)] border-4 border-white aspect-[1377/1142]">
                   <ContentImage
                     field="home.hero-image"
                     src="/home-hero.webp"
@@ -394,7 +394,7 @@ export default async function HomePage() {
                 className="bkf-card overflow-hidden flex flex-col justify-between"
               >
                 <div>
-                  <div className="relative h-56 overflow-hidden">
+                  <div className="relative aspect-[3/2] overflow-hidden">
                     <img
                       src={campaignImage(camp)}
                       alt={camp.title}
@@ -672,11 +672,11 @@ export default async function HomePage() {
             </a>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
             {homepageMedia.map((post) => (
               <div
                 key={post.id}
-                className="group relative rounded-2xl overflow-hidden shadow-xs border border-gray-100 aspect-square bg-gray-900"
+                className="group relative rounded-2xl overflow-hidden shadow-xs border border-gray-100 aspect-[3/2] bg-gray-900"
               >
                 {post.type === "video" ? (
                   <video
@@ -690,7 +690,7 @@ export default async function HomePage() {
                   <img
                     src={post.url}
                     alt={post.title || post.caption || "Gropto field update"}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-cover object-left-top"
                   />
                 )}
                 {post.type !== "video" && post.caption && (

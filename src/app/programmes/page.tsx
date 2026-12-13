@@ -63,13 +63,13 @@ export default async function ProgrammesIndexPage() {
                   className="bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="relative h-56 overflow-hidden">
+                    <div className="relative aspect-[3/2] overflow-hidden">
                       <img
                         src={programmeImage(prog)}
                         alt={prog.title}
-                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        className="w-full h-full object-cover object-left-top"
                       />
-                      <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-brand-600 shadow-md">
+                      <div className="absolute top-3 right-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-brand-600 shadow-md">
                         {prog.category}
                       </div>
                     </div>
