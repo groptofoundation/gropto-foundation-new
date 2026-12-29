@@ -1335,41 +1335,41 @@
         "id": "donate.contact-team",
         "kind": "Link or button",
         "value": "Contact the team"
-        },
-        {
-          "id": "donate.intro",
-          "kind": "Text",
-          "value": "Support community programmes in nutrition, education and healthcare across India."
-        },
-        {
-          "id": "donate.hero-image",
-          "kind": "Image URL",
-          "value": "/donate/community.jpg"
-        },
-        {
-          "id": "donate.make-a-donation",
-          "kind": "Heading",
-          "value": "Make a donation"
-        },
-        {
-          "id": "donate.hosted-checkout",
-          "kind": "Text",
-          "value": "Continue to the payment page to make your donation."
-        },
-        {
-          "id": "donate.bank-transfer",
-          "kind": "Link or button",
-          "value": "View bank transfer details"
-        },
-        {
-          "id": "donate.our-work",
-          "kind": "Link or button",
-          "value": "Explore our work"
-        },
-        {
-          "id": "donate.receipt-help",
-          "kind": "Link or button",
-          "value": "Receipt help"
+      },
+      {
+        "id": "donate.intro",
+        "kind": "Text",
+        "value": "Support community programmes in nutrition, education and healthcare across India."
+      },
+      {
+        "id": "donate.hero-image",
+        "kind": "Image URL",
+        "value": "/donate/community.jpg"
+      },
+      {
+        "id": "donate.make-a-donation",
+        "kind": "Heading",
+        "value": "Make a donation"
+      },
+      {
+        "id": "donate.hosted-checkout",
+        "kind": "Text",
+        "value": "Continue to the payment page to make your donation."
+      },
+      {
+        "id": "donate.bank-transfer",
+        "kind": "Link or button",
+        "value": "View bank transfer details"
+      },
+      {
+        "id": "donate.our-work",
+        "kind": "Link or button",
+        "value": "Explore our work"
+      },
+      {
+        "id": "donate.receipt-help",
+        "kind": "Link or button",
+        "value": "Receipt help"
       }
     ]
   },
@@ -1854,69 +1854,124 @@
     "url": "/legal/privacy",
     "fields": [
       {
-        "id": "privacy.statutory-disclosure",
+        "id": "privacy.updated",
         "kind": "Text",
-        "value": "Statutory Disclosure"
+        "value": "Updated 30 December 2026"
       },
       {
-        "id": "privacy.privacy-policy",
+        "id": "privacy.scope.heading",
         "kind": "Heading",
-        "value": "Privacy Policy"
+        "value": "Website and Android app"
       },
       {
-        "id": "privacy.last-updated-4-november-2026",
+        "id": "privacy.scope.paragraph-1",
         "kind": "Text",
-        "value": "Last updated: 4 November 2026"
+        "value": "This policy applies to the Gropto Foundation website at groptofoundation.org and the Gropto Foundation Android app. The app displays content from the website and opens Foundation forms and services connected to the same systems. Information submitted through those pages is handled as described below."
       },
       {
-        "id": "privacy.gropto-foundation-is-committed-to-protecting",
-        "kind": "Text",
-        "value": "Gropto Foundation is committed to protecting your privacy in full compliance with applicable Indian data protection regulations (including the Digital Personal Data Protection Act). This policy explains how we collect, store, and process donor, volunteer, and partner information."
-      },
-      {
-        "id": "privacy.1-data-we-collect",
+        "id": "privacy.information.heading",
         "kind": "Heading",
-        "value": "1. Data We Collect"
+        "value": "Information we collect and why"
       },
       {
-        "id": "privacy.we-only-collect-data-strictly-necessary",
+        "id": "privacy.information.paragraph-1",
         "kind": "Text",
-        "value": "We only collect data strictly necessary to fulfill donation acknowledgements, volunteer coordination, or CSR partnership communications. This includes name, email, phone number, and address. PAN details are collected solely where required for tax certification receipts."
+        "value": "Contact and grievance forms may collect your name, email, phone number, subject and message, including information you choose to include. We use these details to respond and follow up."
       },
       {
-        "id": "privacy.2-payment-card-security",
+        "id": "privacy.information.paragraph-2",
+        "kind": "Text",
+        "value": "Volunteer and internship applications may include your name, email, phone, skills, availability, preferred location and application notes. The form also offers optional date of birth, father's name and residential address for staff use in certificate preparation. We use application information to review applications, coordinate volunteering, send application and certificate updates and maintain service records."
+      },
+      {
+        "id": "privacy.information.paragraph-3",
+        "kind": "Text",
+        "value": "CSR and partnership enquiries may include your organisation, contact person's name and designation, email, phone, sector, areas of interest, indicative budget and message. Celebration or sponsorship enquiries may include contact details, the occasion, requested date, package and message. We use these details to respond and coordinate enquiries."
+      },
+      {
+        "id": "privacy.information.paragraph-4",
+        "kind": "Text",
+        "value": "Donation records can include donor contact details, donation amount, payment method, status, transaction reference, proof you provide, and receipt details. PAN or address may be recorded where needed for receipts or reporting."
+      },
+      {
+        "id": "privacy.information.paragraph-5",
+        "kind": "Text",
+        "value": "Staff sign-in uses login details and session cookies. Operational and audit records may include timestamps, actions and an IP address where available. We use these records to operate the service and protect staff access."
+      },
+      {
+        "id": "privacy.payment.heading",
         "kind": "Heading",
-        "value": "2. Payment & Card Security"
+        "value": "Donation enquiries and records"
       },
       {
-        "id": "privacy.in-strict-adherence-to-prd-section",
+        "id": "privacy.payment.paragraph-1",
         "kind": "Text",
-        "value": "In strict adherence to PRD Section 19, Gropto Foundation never stores payment card numbers, CVVs, or UPI PINs on its servers. All payment transactions are executed through PCI-DSS certified gateway providers via server-to-server encrypted protocols."
+        "value": "The Donate page directs you to contact the Gropto Foundation team for donation options. If you contact us, we use the information you share to respond and explain the available arrangements."
       },
       {
-        "id": "privacy.3-beneficiary-data-privacy",
+        "id": "privacy.payment.paragraph-2",
+        "kind": "Text",
+        "value": "If a donation is arranged with the team, we may keep its amount, status, transaction reference and any proof you choose to share for reconciliation and receipts. Please share only the information needed to verify your donation."
+      },
+      {
+        "id": "privacy.sharing.heading",
         "kind": "Heading",
-        "value": "3. Beneficiary Data Privacy"
+        "value": "Third-party services and disclosure"
       },
       {
-        "id": "privacy.we-uphold-strict-dignity-standards-for",
+        "id": "privacy.sharing.paragraph-1",
         "kind": "Text",
-        "value": "We uphold strict dignity standards for all community beneficiaries. Photographs or testimonials of minors are never collected or displayed without verified, recorded parental/guardian consent."
+        "value": "We use service providers for website and database hosting, including MongoDB Atlas, and for transactional email, including Gmail SMTP when enabled. These providers process information needed to provide those services."
       },
       {
-        "id": "privacy.4-contact-for-grievances",
+        "id": "privacy.sharing.paragraph-2",
+        "kind": "Text",
+        "value": "Links to WhatsApp, email, Google Maps or social media open third-party services. Those providers handle the information you choose to share with them under their own policies. Google Translate may process page content and technical information when used."
+      },
+      {
+        "id": "privacy.sharing.paragraph-3",
+        "kind": "Text",
+        "value": "Anyone with a valid certificate number or verification link can see public certificate details such as the recipient name, programme, role, hours, issue date, issuer and status. Where applicable, the revocation reason is also shown. Optional date of birth, father's name and residential address are restricted to the staff copy."
+      },
+      {
+        "id": "privacy.sharing.paragraph-4",
+        "kind": "Text",
+        "value": "We may disclose records where required by law or in response to a valid request from a competent authority."
+      },
+      {
+        "id": "privacy.retention.heading",
         "kind": "Heading",
-        "value": "4. Contact for Grievances"
+        "value": "How long we keep data"
       },
       {
-        "id": "privacy.for-any-data-access-rectification-or",
+        "id": "privacy.retention.paragraph-1",
         "kind": "Text",
-        "value": "For any data access, rectification, or deletion requests, please contact our Data Protection Officer at: "
+        "value": "We retain messages, enquiries and applications while they are being handled and for the follow-up and recordkeeping needed to document the outcome. We retain certificate records while needed for issuance, verification and revocation, and keep donation and receipt records for accounting, reconciliation and applicable recordkeeping obligations."
       },
       {
-        "id": "privacy.grievance-groptofoundation-org",
+        "id": "privacy.retention.paragraph-2",
         "kind": "Text",
-        "value": "grievance@groptofoundation.org"
+        "value": "We review deletion requests against those purposes and any ongoing legal, security or dispute-related need. Where records must be retained, we retain only what is needed for that purpose. The retention period depends on the record and its purpose."
+      },
+      {
+        "id": "privacy.security.heading",
+        "kind": "Heading",
+        "value": "How we protect personal data"
+      },
+      {
+        "id": "privacy.security.paragraph-1",
+        "kind": "Text",
+        "value": "The public website uses HTTPS, administrative access requires staff sign-in, and staff records are protected by role-based access. Staff passwords are stored as password hashes and the production staff session cookie is configured as Secure and HttpOnly. Certificate details intended for staff are available only through an authorised staff session."
+      },
+      {
+        "id": "privacy.rights.heading",
+        "kind": "Heading",
+        "value": "Access, correction, deletion and grievances"
+      },
+      {
+        "id": "privacy.rights.paragraph-1",
+        "kind": "Text",
+        "value": "You can request access to your information, correction of inaccurate details or deletion of your personal data by emailing grievance@groptofoundation.org. Include the email address you used and enough context to locate the record, such as your application or certificate number. We may verify your identity before acting on a request. We will explain if we need to retain any records or cannot complete part of the request."
       }
     ]
   },
